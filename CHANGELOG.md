@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.1.14] - 2026-12-06
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-06). Refresh published Plasius package baselines after upstream releases.
 
 - Consume the verified upstream security releases from the weekly dependency rollout; retain existing runtime contracts.
@@ -267,3 +281,4 @@
 [0.1.11]: https://github.com/Plasius-LTD/asset-mcp/releases/tag/v0.1.11
 [0.1.12]: https://github.com/Plasius-LTD/asset-mcp/releases/tag/v0.1.12
 [0.1.13]: https://github.com/Plasius-LTD/asset-mcp/releases/tag/v0.1.13
+[0.1.14]: https://github.com/Plasius-LTD/asset-mcp/releases/tag/v0.1.14
